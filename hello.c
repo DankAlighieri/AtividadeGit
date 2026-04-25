@@ -1,5 +1,8 @@
 #include <stdio.h>
 
 int main() {
-   printf("%s", "Hello World!"); 
+   char nome[20];
+   printf("Who are you?\n");
+   scanf("%s", &nome);
+   printf("Hello, %s!\n", nome); 
 }
